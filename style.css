@@ -1,0 +1,332 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #14157a;
+}
+
+
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sec-biru {
+  background-color: #14157a;
+  color: #ffffff;
+}
+
+.sec-putih {
+  background-color: #ffffff;
+  color: #14157a;
+}
+
+
+.navbar {
+  width: 100%;
+  background-color: #14157a;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.8px;
+  padding-bottom: 3px;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #ffffff;
+}
+
+
+.nav-logo {
+  position: absolute;
+  right: 40px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #ffffff;
+}
+
+
+.konten-tengah {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.judul-section {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 42px;
+  letter-spacing: 1px;
+  margin-bottom: 45px;
+}
+
+.judul-section.biru {
+  color: #14157a;
+}
+
+.judul-section.putih {
+  color: #ffffff;
+}
+
+/* --- 1. HOME --- */
+.home-content {
+  text-align: center;
+  margin: auto 0;
+}
+
+.sapaan {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.judul-utama {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 86px;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.sub-nama {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.home-footer {
+  text-align: center;
+  padding-bottom: 24px;
+  font-size: 13px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  opacity: 0.9;
+}
+
+.about-box {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 850px;
+}
+
+.foto-about {
+  width: 210px;
+  height: 210px;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: 22px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.kartu-about {
+  background-color: #14157a;
+  color: #ffffff;
+  padding: 32px 36px;
+  border-radius: 22px;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 540px;
+}
+
+.kartu-about p + p {
+  margin-top: 14px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px;
+  max-width: 960px;
+  width: 100%;
+  text-align: center;
+}
+
+.item-skill img {
+  width: 115px;
+  height: 130px;
+  object-fit: contain;
+  margin-bottom: 16px;
+  mix-blend-mode: multiply;
+}
+
+.item-skill h3 {
+  font-size: 18px;
+  color: #14157a;
+  margin-bottom: 6px;
+}
+
+.item-skill p {
+  font-size: 12px;
+  color: #444444;
+}
+
+.kotak-project {
+  width: 100%;
+  height: 155px;
+  background-color: #d9d9d9;
+  border-radius: 14px;
+  margin-bottom: 16px;
+}
+
+.item-project h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.item-project p {
+  font-size: 12px;
+  color: #dcdcdc;
+}
+
+
+.item-sertifikat img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  background-color: #ffffff;
+  padding: 6px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.item-sertifikat h3 {
+  font-size: 17px;
+}
+
+
+.lingkaran-foto {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 50px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.lingkaran-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.baris-kontak {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.pil-kontak {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.pil-kontak:hover {
+  transform: translateY(-3px);
+}
+
+.bingkai-ikon {
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bingkai-ikon.ig {
+  border-radius: 9px;
+}
+.bingkai-ikon.ig img {
+  width: 128%;
+  height: 128%;
+  object-fit: cover;
+}
+
+.bingkai-ikon.tiktok {
+  border-radius: 8px;
+  background-color: #000000;
+}
+.bingkai-ikon.tiktok img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bingkai-ikon.wa {
+  border-radius: 50%;
+}
+.bingkai-ikon.wa img {
+  width: 125%;
+  height: 125%;
+  object-fit: cover;
+}
+
+.teks-sosmed {
+  background-color: #14157a;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .judul-utama {
+    font-size: 56px;
+  }
+
+  .about-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-logo {
+    display: none;
+  }
+}
